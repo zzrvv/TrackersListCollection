@@ -41,9 +41,9 @@ _可通过观察 **[ubuntu.torrent](https://ubuntu.com/download/alternative-down
 
 ****
 
-### 更新时间: 2026-12-19
+### 更新时间: 2026-12-20
 
-- **精选列表：**(89 个)  
+- **精选列表：**(88 个)  
  _**https://cf.trackerslist.com/best.txt**_  
 - **完整列表：**(141 个)  
  _**https://cf.trackerslist.com/all.txt**_  
